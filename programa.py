@@ -1,7 +1,11 @@
-def cumprimentar(nome):
-    return f"Olá, {nome}!"
+def classificar_latencia(latencia):
+    if latencia <= 50:
+        return "Boa"
+    else:
+        return "Rever ligação"
 
-nome = input("Qual é o teu nome? ")
-mensagem = cumprimentar(nome)
+latencia = int(input("Latência em ms: "))
 
-print(mensagem)
+resultado = classificar_latencia(latencia)
+
+print(resultado)
